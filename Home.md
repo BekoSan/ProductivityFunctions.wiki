@@ -1,28 +1,23 @@
-# Welcome to the ProductivityFunctions wiki
-
 ![ProductivityLogo](https://github.com/BekoSan/ProductivityFunctions/blob/master/ProductivityLogo.png)
 
-Latest Version 2.1.0
+# Welcome to the ProductivityFunctions wiki
 
+This is a list of extension methods library that help you working with common winforms controls.
 
+available controls methods until now 
 
-### ListView Control
+- ListView  Methods.
+- TreeView Methods.
+- DataGridView Methods.
+- RichTextBox Methods.
+- PictureBox Methods.
+- ComboBox Methods.
+- ImageList Methods.
+- Form Methods.
 
-LoadFilesAndFolders()
-LoadFilesAndFoldersAysnc()
-LoadFilesAndFoldersWithIcons()
-LoadFilesAndFoldersWithIconsAysnc()
+other methods :
+- Image Class Methods.
+- Exception Class methods.
 
-### TreeView Control
-
-LoadFoldersList()
-LoadFoldersListAysnc()
-LoadFilesList()
-LoadFilesListAysnc()
-LoadFilesAndFolders()
-LoadFilesAndFoldersAysnc()
-
-### RichTextBox Control
-LoadFile()
 
 You can download it from [Productivity Functions Nuget](https://www.nuget.org/packages/BekoSan.ProductivityFunctions)
